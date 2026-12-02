@@ -61,4 +61,20 @@ Hooks 默认登记到 macOS 的 `~/.codex/hooks.json` 或 Windows 的 `%USERPROF
 | Mac 联动说明写着 2.0.1 | 2.1.0 的 ZIP 随附说明里，标题沿用了 2.0.1。安装器内的桌宠本体是 **2.1.0**，操作以本页为准。 |
 | 能播动画，头顶没有 Codex 状态 | 检查是否运行的是联动版，Codex 里小猪 Hooks 是否已信任。刚登记时若列表没刷新，可以在当前任务结束后重开 Codex，再用一条新的本地对话测试。 |
 | 换新版时安装器提示小猪还在运行 | 从小猪右键菜单，或 Mac 菜单栏的爪印菜单，选 **退出珍珠小猪**，再打开新版安装器。 |
-| 系统提示未知开发者或发布者 | 这些安装包使用 Apple 本地签名或未做 Windows 代码签名。请先核对下载来源和 Release 的 `SHA256SUMS.txt`，受公司管理的设备按组织的软件安装规则处理。 |
+| Windows 提示「Windows 已保护你的电脑」 | 这是 SmartScreen 提示。参照下方步骤核对文件。 |
+| macOS 提示未知开发者 | 安装包使用本地签名。请核对下载来源和 Release 的 `SHA256SUMS.txt`，受管理的设备按组织的软件安装规则处理。 |
+
+## Windows 提示「Windows 已保护你的电脑」
+
+2.1.0 的 Windows 预览版没有发布者代码签名。SmartScreen 会按文件和发布者的信誉判断是否提示，这个窗口表示目前无法识别该应用。[Microsoft SmartScreen 说明](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+
+1. 从 [GitHub Release](https://github.com/pzmindaria-create/pearl-pig/releases/tag/v2.1.0) 下载与你电脑匹配的 ZIP，并下载同一页的 `SHA256SUMS.txt`。在 ZIP 所在文件夹打开 PowerShell。
+2. 用下面的命令得到 ZIP 的 SHA-256，并与 `SHA256SUMS.txt` 中**同名文件**那一行比较。ARM64 电脑把命令里的 `x64` 改为 `ARM64`。哈希不一致时停止运行并重新下载。
+
+   ```powershell
+   Get-FileHash -LiteralPath '.\PearlPig-Windows-x64.zip' -Algorithm SHA256
+   ```
+
+3. 校验一致且你信任该发布来源时，仍想试用可在这个窗口点 **更多信息**，核对应用名为 `PearlPig.exe`。如果页面提供 **仍要运行**，可选择运行这个文件。公司电脑或系统策略不提供该选项时，请选 **不运行**，由设备管理员处理。保持 SmartScreen 开启。
+
+SHA-256 校验用于确认下载的 ZIP 与发布的文件一致。
