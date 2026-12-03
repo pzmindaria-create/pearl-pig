@@ -8,12 +8,12 @@
 
 | 你想怎么用 | 下载 |
 | --- | --- |
-| 在 Mac 桌面上养一只会转头、可拖动，并能显示 Codex 对话状态的小猪 | [macOS 联动版](https://github.com/pzmindaria-create/pearl-pig/releases/latest/download/PearlPig-macOS-Linked.zip) |
-| 把小猪放进 Codex 自带的迷你浮窗 | [Codex 原生宠物 · macOS 安装器](https://github.com/pzmindaria-create/pearl-pig/releases/latest/download/PearlPig-Codex-Native.zip) |
-| 在 Intel 或 AMD 的 Windows 电脑上运行 | [Windows x64 预览版](https://github.com/pzmindaria-create/pearl-pig/releases/latest/download/PearlPig-Windows-x64.zip) |
-| 在 Windows on ARM 电脑上运行 | [Windows ARM64 预览版](https://github.com/pzmindaria-create/pearl-pig/releases/latest/download/PearlPig-Windows-ARM64.zip) |
+| 在 Mac 桌面上养一只会转头、可拖动，并能显示 Codex 对话状态的小猪 | [macOS 联动版](https://github.com/pzmindaria-create/pearl-pig/releases/download/v2.3.0/PearlPig-macOS-Linked.zip) |
+| 把小猪放进 Codex 自带的迷你浮窗 | [Codex 原生宠物 · macOS 安装器](https://github.com/pzmindaria-create/pearl-pig/releases/download/v2.3.0/PearlPig-Codex-Native.zip) |
+| 在 Intel 或 AMD 的 Windows 电脑上运行 | [Windows x64 预览版](https://github.com/pzmindaria-create/pearl-pig/releases/download/v2.3.0/PearlPig-Windows-x64.zip) |
+| 在 Windows on ARM 电脑上运行 | [Windows ARM64 预览版](https://github.com/pzmindaria-create/pearl-pig/releases/download/v2.3.0/PearlPig-Windows-ARM64.zip) |
 
-在 [Release 下载页](https://github.com/pzmindaria-create/pearl-pig/releases/latest) 下方的 **Assets** 里选 `PearlPig-...` 开头的 ZIP。GitHub 同时自动生成 **Source code (zip)** 和 **Source code (tar.gz)**，它们是仓库内容的快照，当前主要包含说明和演示动图。想直接运行小猪，请选上表里的安装包。
+在 [Release 下载页](https://github.com/pzmindaria-create/pearl-pig/releases/tag/v2.3.0) 下方的 **Assets** 里选 `PearlPig-...` 开头的 ZIP。GitHub 同时自动生成 **Source code (zip)** 和 **Source code (tar.gz)**，它们是仓库内容的快照，当前主要包含说明和演示动图。想直接运行小猪，请选上表里的安装包。
 
 ## 安装 macOS 联动版
 
@@ -75,7 +75,7 @@ Hooks 默认登记到 macOS 的 `~/.codex/hooks.json` 或 Windows 的 `%USERPROF
 
 Windows 预览版没有发布者代码签名。SmartScreen 会按文件和发布者的信誉判断是否提示，这个窗口表示目前无法识别该应用。[Microsoft SmartScreen 说明](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
 
-1. 从 [GitHub Release](https://github.com/pzmindaria-create/pearl-pig/releases/latest) 下载与你电脑匹配的 ZIP，并下载同一页的 `SHA256SUMS.txt`。在 ZIP 所在文件夹打开 PowerShell。
+1. 从 [GitHub Release](https://github.com/pzmindaria-create/pearl-pig/releases/tag/v2.3.0) 下载与你电脑匹配的 ZIP，并下载同一页的 `SHA256SUMS.txt`。在 ZIP 所在文件夹打开 PowerShell。
 2. 用下面的命令得到 ZIP 的 SHA-256，并与 `SHA256SUMS.txt` 中**同名文件**那一行比较。ARM64 电脑把命令里的 `x64` 改为 `ARM64`。哈希不一致时停止运行并重新下载。
 
    ```powershell
